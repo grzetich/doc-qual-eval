@@ -1,6 +1,6 @@
 # Latest run
 
-Run at 2026-12-05T19:03:21+00:00 UTC.
+Run at 2026-12-06T19:02:05+00:00 UTC.
 
 16 patches drafted, 24 findings left for review, 0 findings deliberately not patched.
 
@@ -16,15 +16,15 @@ Run at 2026-12-05T19:03:21+00:00 UTC.
 
 ## Drafted patches
 
-In `reports/proposals/2026-12-05/`. Nothing has been opened.
+In `reports/proposals/2026-12-06/`. Nothing has been opened.
 
 | ID | Target | File | Verified by |
 | --- | --- | --- | --- |
 | 359d824eed | mcp-spec | README.md | Requested https://modelcontextprotocol.io, followed redirects to https://modelco |
 | 9400e69adf | mcp-spec | docs/community/interest-groups/agents.mdx | Requested https://github.com/modelcontextprotocol/agents-wg, followed redirects  |
-| 0d5c8a702c | mcp-python-sdk | README.md | Requested https://modelcontextprotocol.io, followed redirects to https://modelco |
 | a2cf5c22a8 | mcp-python-sdk | README.md | Requested https://modelcontextprotocol.io/specification/latest, followed redirec |
 | d99cbd1a33 | mcp-python-sdk | docs/advanced/low-level-server.md | Requested https://modelcontextprotocol.io/specification/latest/basic#json-schema |
+| 0d5c8a702c | mcp-python-sdk | README.md | Requested https://modelcontextprotocol.io, followed redirects to https://modelco |
 | 78f0094b36 | mcp-python-sdk | docs/advanced/skills.md | Requested https://agentskills.io/, followed redirects to https://agentskills.io/ |
 | d676ebedb3 | mcp-python-sdk | docs/get-started/installation.md | Requested https://anyio.readthedocs.io/, followed redirects to https://anyio.rea |
 | 41c25f8393 | mcp-python-sdk | docs/get-started/installation.md | Requested https://opentelemetry-python.readthedocs.io/, followed redirects to ht |
