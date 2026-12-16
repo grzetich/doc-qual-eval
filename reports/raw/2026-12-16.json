@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-16T04:56:17+00:00",
+  "run_at": "2026-12-16T20:08:31+00:00",
   "threshold": 7.0,
   "generation": false,
   "targets": [
@@ -19,12 +19,12 @@
     {
       "name": "mcp-spec",
       "type": "contribution",
-      "revision": "583690b",
+      "revision": "f612000",
       "gates": [
         {
           "gate": "checkout",
           "status": "ok",
-          "summary": "cloned at 583690b"
+          "summary": "cloned at f612000"
         },
         {
           "gate": "links",
@@ -64,7 +64,7 @@
         {
           "gate": "links",
           "status": "ok",
-          "summary": "80 links checked, 14 findings, 7 inconclusive, 0 auth or consent redirects ignored",
+          "summary": "80 links checked, 16 findings, 5 inconclusive, 0 auth or consent redirects ignored",
           "findings": []
         },
         {
@@ -93,7 +93,7 @@
         {
           "gate": "links",
           "status": "ok",
-          "summary": "36 links checked, 3 findings, 6 inconclusive, 2 auth or consent redirects ignored",
+          "summary": "36 links checked, 4 findings, 6 inconclusive, 2 auth or consent redirects ignored",
           "findings": []
         },
         {
@@ -446,23 +446,6 @@
       "target": "mcp-spec",
       "gate": "links",
       "kind": "redirected_link",
-      "message": "https://www.lfprojects.org/policies/ redirects to https://lfprojects.org/policies/ (redirect crosses hosts, www.lfprojects.org to lfprojects.org; a person should confirm the new host is the intended home)",
-      "tier": "review_only",
-      "path": "docs/community/governance.mdx",
-      "line": 10,
-      "evidence": {
-        "url": "https://www.lfprojects.org/policies/",
-        "final": "https://lfprojects.org/policies/",
-        "status": 200,
-        "verdict": "review",
-        "reason": "redirect crosses hosts, www.lfprojects.org to lfprojects.org; a person should confirm the new host is the intended home"
-      },
-      "id": "8a494aa9cd"
-    },
-    {
-      "target": "mcp-spec",
-      "gate": "links",
-      "kind": "redirected_link",
       "message": "3 occurrences of the same pattern in docs/community/interest-groups/auth.mdx: https://www.rfc-editor.org/rfc/rfc7591 redirects to https://www.rfc-editor.org/info/rfc7591/ (same host, resource preserved, canonical form of the same page)",
       "tier": "review_only",
       "path": "docs/community/interest-groups/auth.mdx",
@@ -483,6 +466,23 @@
         "note": "Repeated at this scale this is a convention, a generator, or platform behaviour rather than a mistake. Confirm the pattern is wrong before patching any of it."
       },
       "id": "efcffa311e"
+    },
+    {
+      "target": "mcp-spec",
+      "gate": "links",
+      "kind": "redirected_link",
+      "message": "https://www.lfprojects.org/policies/ redirects to https://lfprojects.org/policies/ (redirect crosses hosts, www.lfprojects.org to lfprojects.org; a person should confirm the new host is the intended home)",
+      "tier": "review_only",
+      "path": "docs/community/governance.mdx",
+      "line": 10,
+      "evidence": {
+        "url": "https://www.lfprojects.org/policies/",
+        "final": "https://lfprojects.org/policies/",
+        "status": 200,
+        "verdict": "review",
+        "reason": "redirect crosses hosts, www.lfprojects.org to lfprojects.org; a person should confirm the new host is the intended home"
+      },
+      "id": "8a494aa9cd"
     },
     {
       "target": "mcp-spec",
@@ -522,6 +522,23 @@
       "target": "mcp-python-sdk",
       "gate": "links",
       "kind": "redirected_link",
+      "message": "https://modelcontextprotocol.io redirects to https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro (same host, resource preserved, canonical form of the same page)",
+      "tier": "draftable",
+      "path": "README.md",
+      "line": 24,
+      "evidence": {
+        "url": "https://modelcontextprotocol.io",
+        "final": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro",
+        "status": 200,
+        "verdict": "safe",
+        "reason": "same host, resource preserved, canonical form of the same page"
+      },
+      "id": "0d5c8a702c"
+    },
+    {
+      "target": "mcp-python-sdk",
+      "gate": "links",
+      "kind": "redirected_link",
       "message": "https://modelcontextprotocol.io/specification/latest redirects to https://modelcontextprotocol.io/specification/2026-07-28 (same host, resource preserved, canonical form of the same page)",
       "tier": "draftable",
       "path": "README.md",
@@ -551,6 +568,23 @@
         "reason": "same host, resource preserved, canonical form of the same page"
       },
       "id": "d99cbd1a33"
+    },
+    {
+      "target": "mcp-python-sdk",
+      "gate": "links",
+      "kind": "redirected_link",
+      "message": "https://agentskills.io/ redirects to https://agentskills.io/home (same host, resource preserved, canonical form of the same page)",
+      "tier": "draftable",
+      "path": "docs/advanced/skills.md",
+      "line": 4,
+      "evidence": {
+        "url": "https://agentskills.io/",
+        "final": "https://agentskills.io/home",
+        "status": 200,
+        "verdict": "safe",
+        "reason": "same host, resource preserved, canonical form of the same page"
+      },
+      "id": "78f0094b36"
     },
     {
       "target": "mcp-python-sdk",
@@ -640,16 +674,19 @@
     {
       "target": "mcp-python-sdk",
       "gate": "links",
-      "kind": "dead_link",
-      "message": "https://api.groq.com/openai/v1/chat/completions returns 404",
-      "tier": "review_only",
-      "path": "examples/clients/simple-chatbot/README.md",
-      "line": 29,
+      "kind": "redirected_link",
+      "message": "https://modelcontextprotocol.io/specification/latest/server/resources redirects to https://modelcontextprotocol.io/specification/2026-07-28/server/resources (same host, resource preserved, canonical form of the same page)",
+      "tier": "draftable",
+      "path": "docs/servers/uri-templates.md",
+      "line": 16,
       "evidence": {
-        "url": "https://api.groq.com/openai/v1/chat/completions",
-        "status": 404
+        "url": "https://modelcontextprotocol.io/specification/latest/server/resources",
+        "final": "https://modelcontextprotocol.io/specification/2026-07-28/server/resources",
+        "status": 200,
+        "verdict": "safe",
+        "reason": "same host, resource preserved, canonical form of the same page"
       },
-      "id": "d33309d491"
+      "id": "f25a934431"
     },
     {
       "target": "mcp-python-sdk",
@@ -671,19 +708,33 @@
     {
       "target": "mcp-python-sdk",
       "gate": "links",
-      "kind": "redirected_link",
-      "message": "https://modelcontextprotocol.io/specification/latest/server/resources redirects to https://modelcontextprotocol.io/specification/2026-07-28/server/resources (same host, resource preserved, canonical form of the same page)",
-      "tier": "draftable",
-      "path": "docs/servers/uri-templates.md",
-      "line": 16,
+      "kind": "dead_link",
+      "message": "https://api.groq.com/openai/v1/chat/completions returns 404",
+      "tier": "review_only",
+      "path": "examples/clients/simple-chatbot/README.md",
+      "line": 29,
       "evidence": {
-        "url": "https://modelcontextprotocol.io/specification/latest/server/resources",
-        "final": "https://modelcontextprotocol.io/specification/2026-07-28/server/resources",
+        "url": "https://api.groq.com/openai/v1/chat/completions",
+        "status": 404
+      },
+      "id": "d33309d491"
+    },
+    {
+      "target": "mcp-python-sdk",
+      "gate": "links",
+      "kind": "redirected_link",
+      "message": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/2133 redirects to https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2133 (same host, resource preserved, canonical form of the same page)",
+      "tier": "draftable",
+      "path": "examples/stories/apps/README.md",
+      "line": 36,
+      "evidence": {
+        "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/2133",
+        "final": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2133",
         "status": 200,
         "verdict": "safe",
         "reason": "same host, resource preserved, canonical form of the same page"
       },
-      "id": "f25a934431"
+      "id": "9bc777a632"
     },
     {
       "target": "mcp-python-sdk",
@@ -717,23 +768,6 @@
       "target": "mcp-python-sdk",
       "gate": "links",
       "kind": "redirected_link",
-      "message": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/2133 redirects to https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2133 (same host, resource preserved, canonical form of the same page)",
-      "tier": "draftable",
-      "path": "examples/stories/apps/README.md",
-      "line": 36,
-      "evidence": {
-        "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/2133",
-        "final": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2133",
-        "status": 200,
-        "verdict": "safe",
-        "reason": "same host, resource preserved, canonical form of the same page"
-      },
-      "id": "9bc777a632"
-    },
-    {
-      "target": "mcp-python-sdk",
-      "gate": "links",
-      "kind": "redirected_link",
       "message": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/2577 redirects to https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2577 (same host, resource preserved, canonical form of the same page)",
       "tier": "draftable",
       "path": "docs/handlers/sampling-and-roots.md",
@@ -746,23 +780,6 @@
         "reason": "same host, resource preserved, canonical form of the same page"
       },
       "id": "2c67387f85"
-    },
-    {
-      "target": "mcp-typescript-sdk",
-      "gate": "links",
-      "kind": "redirected_link",
-      "message": "https://modelcontextprotocol.io/specification/latest redirects to https://modelcontextprotocol.io/specification/2026-07-28 (same host, resource preserved, canonical form of the same page)",
-      "tier": "draftable",
-      "path": "README.md",
-      "line": 151,
-      "evidence": {
-        "url": "https://modelcontextprotocol.io/specification/latest",
-        "final": "https://modelcontextprotocol.io/specification/2026-07-28",
-        "status": 200,
-        "verdict": "safe",
-        "reason": "same host, resource preserved, canonical form of the same page"
-      },
-      "id": "2d67178b6a"
     },
     {
       "target": "mcp-typescript-sdk",
@@ -785,6 +802,23 @@
       "target": "mcp-typescript-sdk",
       "gate": "links",
       "kind": "redirected_link",
+      "message": "https://modelcontextprotocol.io/specification/latest redirects to https://modelcontextprotocol.io/specification/2026-07-28 (same host, resource preserved, canonical form of the same page)",
+      "tier": "draftable",
+      "path": "README.md",
+      "line": 151,
+      "evidence": {
+        "url": "https://modelcontextprotocol.io/specification/latest",
+        "final": "https://modelcontextprotocol.io/specification/2026-07-28",
+        "status": 200,
+        "verdict": "safe",
+        "reason": "same host, resource preserved, canonical form of the same page"
+      },
+      "id": "2d67178b6a"
+    },
+    {
+      "target": "mcp-typescript-sdk",
+      "gate": "links",
+      "kind": "redirected_link",
       "message": "https://modelcontextprotocol.io/community/seps/414-request-meta redirects to https://modelcontextprotocol.io/seps/414-request-meta (same host, resource preserved, canonical form of the same page)",
       "tier": "draftable",
       "path": "docs/advanced/opentelemetry.md",
@@ -797,6 +831,20 @@
         "reason": "same host, resource preserved, canonical form of the same page"
       },
       "id": "2fa5d50fba"
+    },
+    {
+      "target": "mcp-typescript-sdk",
+      "gate": "links",
+      "kind": "dead_link",
+      "message": "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/mcp.md returns 404",
+      "tier": "review_only",
+      "path": "docs/advanced/opentelemetry.md",
+      "line": 7,
+      "evidence": {
+        "url": "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/mcp.md",
+        "status": 404
+      },
+      "id": "07bf423b3e"
     }
   ],
   "proposals": [
@@ -817,6 +865,14 @@
       "verification": "Requested https://github.com/modelcontextprotocol/agents-wg, followed redirects to https://github.com/modelcontextprotocol/agents-ig (HTTP 200). Classified as a genuine move: same host, resource preserved, canonical form of the same page."
     },
     {
+      "finding_id": "0d5c8a702c",
+      "target": "mcp-python-sdk",
+      "path": "README.md",
+      "diff": "--- a/README.md\n+++ b/README.md\n@@ -21,7 +21,7 @@\n \n ## What is MCP?\n \n-The [Model Context Protocol](https://modelcontextprotocol.io) lets you build servers that expose data and functionality to LLM applications in a secure, standardized way. Think of it like a web API, but designed for LLM interactions. With this SDK you can:\n+The [Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro) lets you build servers that expose data and functionality to LLM applications in a secure, standardized way. Think of it like a web API, but designed for LLM interactions. With this SDK you can:\n \n - **Build MCP servers** that expose tools, resources, and prompts to any MCP host\n - **Build MCP clients** that connect to any MCP server\n",
+      "rationale": "The documented URL redirects. Pointing it at the resolved location removes a hop and survives the redirect being retired.",
+      "verification": "Requested https://modelcontextprotocol.io, followed redirects to https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro (HTTP 200). Classified as a genuine move: same host, resource preserved, canonical form of the same page."
+    },
+    {
       "finding_id": "a2cf5c22a8",
       "target": "mcp-python-sdk",
       "path": "README.md",
@@ -831,6 +887,14 @@
       "diff": "--- a/docs/advanced/low-level-server.md\n+++ b/docs/advanced/low-level-server.md\n@@ -119,7 +119,7 @@\n \n ## The dialect is JSON Schema 2020-12\n \n-`input_schema` and `output_schema` are JSON Schema, and the [MCP specification](https://modelcontextprotocol.io/specification/latest/basic#json-schema-usage) fixes the dialect: a schema with no `$schema` key is **JSON Schema 2020-12**. The schemas `MCPServer` generates rely on that default (Pydantic writes 2020-12 and omits the key), and a hand-written dict is held to it too, so the full 2020-12 vocabulary is available:\n+`input_schema` and `output_schema` are JSON Schema, and the [MCP specification](https://modelcontextprotocol.io/specification/2026-07-28/basic) fixes the dialect: a schema with no `$schema` key is **JSON Schema 2020-12**. The schemas `MCPServer` generates rely on that default (Pydantic writes 2020-12 and omits the key), and a hand-written dict is held to it too, so the full 2020-12 vocabulary is available:\n \n ```python title=\"server.py\" hl_lines=\"8 14-15\"\n --8<-- \"docs_src/lowlevel/tutorial007.py\"\n",
       "rationale": "The documented URL redirects. Pointing it at the resolved location removes a hop and survives the redirect being retired.",
       "verification": "Requested https://modelcontextprotocol.io/specification/latest/basic#json-schema-usage, followed redirects to https://modelcontextprotocol.io/specification/2026-07-28/basic (HTTP 200). Classified as a genuine move: same host, resource preserved, canonical form of the same page."
+    },
+    {
+      "finding_id": "78f0094b36",
+      "target": "mcp-python-sdk",
+      "path": "docs/advanced/skills.md",
+      "diff": "--- a/docs/advanced/skills.md\n+++ b/docs/advanced/skills.md\n@@ -1,7 +1,7 @@\n # Skills\n \n [SEP-2640](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2640) defines a\n-convention for serving [Agent Skills](https://agentskills.io/) over MCP. A skill is just a\n+convention for serving [Agent Skills](https://agentskills.io/home) over MCP. A skill is just a\n directory of files \u2014 at minimum a `SKILL.md` with YAML frontmatter \u2014 that you expose as ordinary\n MCP resources, conventionally under a `skill://` URI.\n \n",
+      "rationale": "The documented URL redirects. Pointing it at the resolved location removes a hop and survives the redirect being retired.",
+      "verification": "Requested https://agentskills.io/, followed redirects to https://agentskills.io/home (HTTP 200). Classified as a genuine move: same host, resource preserved, canonical form of the same page."
     },
     {
       "finding_id": "d676ebedb3",
@@ -889,20 +953,20 @@
       "verification": "Requested https://github.com/modelcontextprotocol/modelcontextprotocol/issues/2577, followed redirects to https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2577 (HTTP 200). Classified as a genuine move: same host, resource preserved, canonical form of the same page."
     },
     {
-      "finding_id": "2d67178b6a",
-      "target": "mcp-typescript-sdk",
-      "path": "README.md",
-      "diff": "--- a/README.md\n+++ b/README.md\n@@ -148,7 +148,7 @@\n - [Troubleshooting](docs/troubleshooting.md) \u2014 common errors and their fixes\n - [API reference](https://ts.sdk.modelcontextprotocol.io/v2/api/)\n - [MCP documentation](https://modelcontextprotocol.io/docs)\n-- [MCP specification](https://modelcontextprotocol.io/specification/latest)\n+- [MCP specification](https://modelcontextprotocol.io/specification/2026-07-28)\n \n ### Building docs locally\n \n",
-      "rationale": "The documented URL redirects. Pointing it at the resolved location removes a hop and survives the redirect being retired.",
-      "verification": "Requested https://modelcontextprotocol.io/specification/latest, followed redirects to https://modelcontextprotocol.io/specification/2026-07-28 (HTTP 200). Classified as a genuine move: same host, resource preserved, canonical form of the same page."
-    },
-    {
       "finding_id": "a5b8a997e4",
       "target": "mcp-typescript-sdk",
       "path": "README.md",
       "diff": "--- a/README.md\n+++ b/README.md\n@@ -147,7 +147,7 @@\n - [Documentation site](https://ts.sdk.modelcontextprotocol.io/v2/) \u2014 the full guides: tools, resources, prompts, serving over HTTP and stdio, clients, OAuth, and migration\n - [Troubleshooting](docs/troubleshooting.md) \u2014 common errors and their fixes\n - [API reference](https://ts.sdk.modelcontextprotocol.io/v2/api/)\n-- [MCP documentation](https://modelcontextprotocol.io/docs)\n+- [MCP documentation](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)\n - [MCP specification](https://modelcontextprotocol.io/specification/latest)\n \n ### Building docs locally\n",
       "rationale": "The documented URL redirects. Pointing it at the resolved location removes a hop and survives the redirect being retired.",
       "verification": "Requested https://modelcontextprotocol.io/docs, followed redirects to https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro (HTTP 200). Classified as a genuine move: same host, resource preserved, canonical form of the same page."
+    },
+    {
+      "finding_id": "2d67178b6a",
+      "target": "mcp-typescript-sdk",
+      "path": "README.md",
+      "diff": "--- a/README.md\n+++ b/README.md\n@@ -148,7 +148,7 @@\n - [Troubleshooting](docs/troubleshooting.md) \u2014 common errors and their fixes\n - [API reference](https://ts.sdk.modelcontextprotocol.io/v2/api/)\n - [MCP documentation](https://modelcontextprotocol.io/docs)\n-- [MCP specification](https://modelcontextprotocol.io/specification/latest)\n+- [MCP specification](https://modelcontextprotocol.io/specification/2026-07-28)\n \n ### Building docs locally\n \n",
+      "rationale": "The documented URL redirects. Pointing it at the resolved location removes a hop and survives the redirect being retired.",
+      "verification": "Requested https://modelcontextprotocol.io/specification/latest, followed redirects to https://modelcontextprotocol.io/specification/2026-07-28 (HTTP 200). Classified as a genuine move: same host, resource preserved, canonical form of the same page."
     },
     {
       "finding_id": "2fa5d50fba",
