@@ -1,6 +1,6 @@
 # Latest run
 
-Run at 2026-12-22T17:50:13+00:00 UTC.
+Run at 2026-12-23T17:43:17+00:00 UTC.
 
 12 patches drafted, 21 findings left for review, 0 findings deliberately not patched.
 
@@ -10,13 +10,13 @@ Run at 2026-12-22T17:50:13+00:00 UTC.
 | --- | --- | --- | --- |
 | stripe-docs | pages |  | page_fetch:ok |
 | mcp-spec | contribution | fb2bcf7 | checkout:ok, links:ok, prose:skipped, jsonschema:ok, dedupe:ok |
-| mcp-python-sdk | contribution | 8472c8a | checkout:ok, links:ok, prose:skipped, generation:skipped |
-| mcp-typescript-sdk | contribution | be37b5c | checkout:ok, links:ok, prose:skipped |
+| mcp-python-sdk | contribution | 528341b | checkout:ok, links:ok, prose:skipped, generation:skipped |
+| mcp-typescript-sdk | contribution | 67bff62 | checkout:ok, links:ok, prose:skipped |
 | stripe | benchmark |  | fetch:ok, artie:error |
 
 ## Drafted patches
 
-In `reports/proposals/2026-12-22/`. Nothing has been opened.
+In `reports/proposals/2026-12-23/`. Nothing has been opened.
 
 | ID | Target | File | Verified by |
 | --- | --- | --- | --- |
@@ -29,8 +29,8 @@ In `reports/proposals/2026-12-22/`. Nothing has been opened.
 | d676ebedb3 | mcp-python-sdk | docs/get-started/installation.md | Requested https://anyio.readthedocs.io/, followed redirects to https://anyio.rea |
 | 41c25f8393 | mcp-python-sdk | docs/get-started/installation.md | Requested https://opentelemetry-python.readthedocs.io/, followed redirects to ht |
 | b168171a30 | mcp-python-sdk | docs/get-started/installation.md | Requested https://typing-extensions.readthedocs.io/, followed redirects to https |
-| a5b8a997e4 | mcp-typescript-sdk | README.md | Requested https://modelcontextprotocol.io/docs, followed redirects to https://mo |
 | 2d67178b6a | mcp-typescript-sdk | README.md | Requested https://modelcontextprotocol.io/specification/latest, followed redirec |
+| a5b8a997e4 | mcp-typescript-sdk | README.md | Requested https://modelcontextprotocol.io/docs, followed redirects to https://mo |
 | 2fa5d50fba | mcp-typescript-sdk | docs/advanced/opentelemetry.md | Requested https://modelcontextprotocol.io/community/seps/414-request-meta, follo |
 
 ## Findings needing a human
@@ -56,8 +56,8 @@ Real findings where the correct fix is not derivable from the document.
 | stripe-docs | page_omits_parameters | https://docs.stripe.com/api/customers: | page names endpoints but documents no parameters, so generated calls are assembled from as |
 | mcp-spec | redirected_link | docs/community/communication.mdx:12 | https://discord.gg/modelcontextprotocol redirects to https://discord.com/invite/modelconte |
 | mcp-spec | redirected_link | docs/community/interest-groups/auth.mdx:18 | 3 occurrences of the same pattern in docs/community/interest-groups/auth.mdx: https://www. |
-| mcp-spec | redirected_link | docs/community/interest-groups/enterprise-managed-authorization.mdx:68 | https://discord.gg/xw55W9Sw5s redirects to https://discord.com/invite/xw55W9Sw5s (redirect |
 | mcp-spec | redirected_link | docs/community/governance.mdx:10 | https://www.lfprojects.org/policies/ redirects to https://lfprojects.org/policies/ (redire |
+| mcp-spec | redirected_link | docs/community/interest-groups/enterprise-managed-authorization.mdx:68 | https://discord.gg/xw55W9Sw5s redirects to https://discord.com/invite/xw55W9Sw5s (redirect |
 | mcp-python-sdk | redirected_link | docs/get-started/installation.md:30 | https://docs.pydantic.dev/ redirects to https://pydantic.dev/docs/ (redirect crosses hosts |
 | mcp-typescript-sdk | dead_link | docs/advanced/opentelemetry.md:7 | https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/mcp.md  |
 
